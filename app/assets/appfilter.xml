@@ -11963,6 +11963,14 @@
   <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityPrideSpecial}" drawable="metrolist_debug" name="Metrolist Debug" />
   <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityZenithBlack}" drawable="metrolist_debug" name="Metrolist Debug" />
   <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityZenithWhite}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityAurumDark}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityAurumLight}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityGradientLight}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityHazeDark}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityLeapDark}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityPrideSpectrum}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityTrainBlack}" drawable="metrolist_debug" name="Metrolist Debug" />
+  <item component="ComponentInfo{com.metrolist.music.debug/com.metrolist.android.MainActivityTrainWhite}" drawable="metrolist_debug" name="Metrolist Debug" />
   <item component="ComponentInfo{com.andymstone.metronome/com.andymstone.metronome.MetronomeBeatsActivity}" drawable="metronome_beats" name="Metronome Beats" />
   <item component="ComponentInfo{mh.knoedelbart.metronomerous/mh.knoedelbart.metronomerous.MetronomiconActivity}" drawable="metronomerous" name="Metronomerous" />
   <item component="ComponentInfo{com.metropcs.metrozone/com.ironsource.aura.news.presentation.splash_activity.SplashActivity}" drawable="metrozone" name="metroZone" />
